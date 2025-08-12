@@ -44,6 +44,7 @@ public class QuizBot extends TelegramLongPollingBot {
         }
     }
 
+
     private void sendText(String chatId, String text) {
         try {
             execute(SendMessage.builder()

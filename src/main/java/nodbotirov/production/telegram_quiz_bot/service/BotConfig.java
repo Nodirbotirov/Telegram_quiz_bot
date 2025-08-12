@@ -13,6 +13,7 @@ public class BotConfig {
         this.quizBot = quizBot;
     }
 
+
     @Bean
     public TelegramBotsApi telegramBotsApi() throws Exception {
         TelegramBotsApi botsApi = new TelegramBotsApi(DefaultBotSession.class);
